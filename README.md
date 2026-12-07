@@ -1,2 +1,18 @@
-# iscan-connect-releases
-iSCAN Connect (POS PC) release binaries — signed update manifest
+# iSCAN Connect 배포 저장소
+
+매장 POS PC 에서 쓰는 **iSCAN Connect** 프로그램의 배포 파일을 올리는 곳입니다.
+
+## 올라가는 파일
+
+| 파일 | 쓰임 |
+|---|---|
+| `EdgeNotify-Setup.exe` | 처음 설치할 때 POS PC 에서 실행합니다. 관리자 권한이 필요 없습니다. |
+| `EdgeNotify.exe` | 설치된 프로그램이 스스로 받아 바꾸는 실행 파일입니다. 직접 받지 않아도 됩니다. |
+| `iscan-connect-update.txt` | 프로그램이 새 판을 확인할 때 읽는 서명된 업데이트 정보입니다. |
+
+설치된 iSCAN Connect 는 이 저장소의 최신 릴리스와 매장 iSCAN 키오스크가 내주는 판을 견줘, 더 높은 판을 스스로 받아 바꿉니다.
+업데이트 정보는 서명으로 확인하므로, 서명이 맞지 않는 파일은 받지 않습니다.
+
+## 소스 코드
+
+이 저장소에는 소스 코드가 없습니다. 릴리스마다 보이는 「Source code (zip)」 · 「Source code (tar.gz)」 는 GitHub 이 저절로 붙이는 이 저장소의 압축본이며, 이 안내 문서 하나만 들어 있습니다.
